@@ -48,14 +48,12 @@ export async function createNote(newTask: FormValues) {
 }
 
 export async function deleteNote(id: string) {
-  console.log(id);
   const response = await nextServer.delete<Note>(`/notes/${id}`);
   return response.data;
 }
 
 export async function register(data: UserRegisterData) {
   const response = await nextServer.post<User>("/auth/register", data);
-  console.log(response);
   return response.data;
 }
 

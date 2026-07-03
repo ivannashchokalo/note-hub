@@ -53,7 +53,7 @@ export async function getMe() {
 export async function refreshSession() {
   const cookieStore = await cookies();
 
-  const res = await nextServer.post("/auth/refresh", {
+  const res = await nextServer.post("/auth/refresh", null, {
     headers: {
       Cookie: cookieStore.toString(),
     },

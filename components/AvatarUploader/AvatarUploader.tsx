@@ -50,6 +50,9 @@ export default function AvatarUploader({
         height={120}
         className={css.avatar}
       />
+      <button type="button" className={css.button}>
+        Choose photo
+      </button>
     </div>
   );
 }
